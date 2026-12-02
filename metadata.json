@@ -1,0 +1,6 @@
+{
+  "name": "KriptoBot",
+  "description": "Sesli uyarı veren kripto dip, tavan, al ve sat sinyal botu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

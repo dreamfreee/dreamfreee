@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">KriptoBot</string>
+    <string name="nav_market">Piyasa</string>
+    <string name="nav_bot">Sesli Bot</string>
+    <string name="nav_history">Sinyaller</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="bot_status_active">Bot Aktif • Tarama Yapıyor</string>
+    <string name="bot_status_paused">Bot Beklemede</string>
+    <string name="bot_voice_on">Sesli Uyarı Açık</string>
+    <string name="bot_voice_off">Sesli Uyarı Kapalı</string>
+    <string name="btn_scan_now">Şimdi Tara</string>
+    <string name="btn_test_voice">Sesi Test Et</string>
+    <string name="btn_speak_summary">Özeti Sesli Oku</string>
+
+    <string name="signal_buy_dip">DİP • AL</string>
+    <string name="signal_sell_top">TAVAN • SAT</string>
+    <string name="signal_near_buy">DİBE YAKIN</string>
+    <string name="signal_near_sell">TAVANA YAKIN</string>
+    <string name="signal_neutral">İZLEMEDE</string>
+
+    <string name="filter_all">Tümü</string>
+    <string name="filter_buy">Al / Dip</string>
+    <string name="filter_sell">Sat / Tavan</string>
+
+    <string name="label_buy_point">Alış Noktası (Dip)</string>
+    <string name="label_sell_point">Satış Noktası (Tavan)</string>
+    <string name="label_stop_loss">Stop-Loss</string>
+    <string name="label_rsi">RSI (14)</string>
+    <string name="label_bollinger">Bollinger</string>
+    <string name="label_distance_dip">Dibe Uzaklık</string>
+    <string name="label_distance_top">Tavana Uzaklık</string>
+
+    <string name="error_network_title">Bağlantı Sorunu</string>
+    <string name="retry">Tekrar Dene</string>
+    <string name="empty_history">Henüz kaydedilmiş dip veya tavan sinyali yok. Bot tarama yaptıkça sinyaller burada birikecek.</string>
+    <string name="search_coin_hint">Coin ara (BTC, ETH, SOL…)</string>
+</resources>
